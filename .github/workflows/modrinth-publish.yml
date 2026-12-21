@@ -63,6 +63,7 @@ jobs:
             26.1.x
             26.2
             26.3
+            26.4
 
       - name: Bundle datapack as mod
         run: |
@@ -198,7 +199,7 @@ jobs:
             *This release was automatically generated via GitHub Actions*
           loaders: '["fabric", "forge", "neoforge", "quilt"]'
           game-versions: |-
-            26.3
+            26.4
           dependencies: |-
             [{
                 "project_id": "P7dR8mSH",
